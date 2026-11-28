@@ -56,6 +56,15 @@ Folder latihan dan catatan belajar bahasa pemrograman Python.
 - [x] 30_benchmark_timeit.py — benchmark mikro dengan `timeit`/`repeat`
 - [x] pyproject.toml — packaging `setuptools` + simulasi build/publish ke TestPyPI
 
+### Tahap 8 - Konkurensi, HTTP & Profiling (2026-11-27)
+- [x] 31_threading_lock.py - `threading`, `Lock`, `queue.Queue`, `ThreadPoolExecutor`
+- [x] 32_multiprocessing_pool.py - `ProcessPoolExecutor`, beban CPU-bound, guard `__main__`
+- [x] 33_asyncio_gather.py - `gather`, `as_completed`, `wait_for`, `TaskGroup`
+- [x] 34_http_json.py - `urllib.request`, parsing JSON, penanganan HTTP error
+- [x] 35_design_pattern.py - Strategy, Factory, Observer, Singleton
+- [x] 36_profiling.py - `cProfile`, `pstats`, `tracemalloc`, `perf_counter`
+- [x] 37_web_scraping.py - `html.parser`, ekstraksi judul/tautan, etika scraping
+
 ### Mini Project
 - [x] 16_mini_project_kasir.py — Kasir CLI (OOP, exception, JSON, type hints)
   - `python 16_mini_project_kasir.py` untuk demo
