@@ -8,7 +8,7 @@ Repository untuk pembelajaran bahasa pemrograman **Rust** dan **Python**.
 belajar-rust-python/
 ├── rust/       # Latihan dan catatan belajar Rust
 ├── python/     # Latihan dan catatan belajar Python
-└── README.md   # Roadmap belajar
+└── README.md   # Roadmap belajar dan aktivasi
 ```
 
 ## Roadmap
