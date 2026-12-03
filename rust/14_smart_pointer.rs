@@ -6,6 +6,9 @@
 //   Rc<T>           : banyak pemilik, hanya untuk single-thread
 //   Arc<T>          : banyak pemilik, aman antar-thread (atomic)
 //   RefCell<T>      : interior mutability, aturan borrow dicek saat runtime
+//
+// Catatan (2026-12-03): latihan tambahan boleh membandingkan performa Box vs Rc
+// dalam skenario single-thread versus multi-thread.
 //   Weak<T>         : reference tanpa kepemilikan, mencegah reference cycle
 //
 // Catatan: Rc/RefCell BUKAN untuk multi-thread. Untuk itu pakai Arc/Mutex.

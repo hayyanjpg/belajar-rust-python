@@ -4,6 +4,9 @@
 
 nama = "Hayyan"  # tipe str (string) - teks
 umur = 20  # tipe int (integer) - bilangan bulat
+
+# Catatan (2026-12-03): latihan lanjutan boleh mencoba type hint eksplisit
+# dan anotasi variabel dengan typing module.
 tinggi = 170.5  # tipe float - bilangan desimal
 is_active = True  # tipe bool (boolean) - True/False
 

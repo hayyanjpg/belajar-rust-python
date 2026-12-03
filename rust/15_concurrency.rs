@@ -4,6 +4,9 @@
 //
 // Alat utama di standard library:
 // - thread::spawn / thread::scope : membuat thread
+//
+// Catatan (2026-12-03): latihan lanjutan bisa mencoba membangun thread pool
+// sederhana dengan mpsc dan Mutex.
 // - mpsc::channel                : kirim pesan antar-thread
 // - Arc<T>                       : shared ownership antar-thread
 // - Mutex<T> / RwLock<T>         : akses eksklusif ke data bersama
