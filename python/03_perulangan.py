@@ -4,6 +4,9 @@ print("For loop dengan range:")
 for i in range(1, 6):
     print("  iterasi ke -", i)
 
+# Catatan (2026-12-03): latihan lanjutan bisa mencoba nested loop dan
+# kontrol flow dengan break/continue pada struktur data kompleks.
+
 print("For loop dengan string:")
 for huruf in "Rust":
     print("  huruf:", huruf)
