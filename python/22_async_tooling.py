@@ -3,6 +3,9 @@
 
 Tahap 5: Spesialisasi - Async & Tooling
 Materi: asyncio, aiohttp, mypy, black, ruff
+
+Catatan (2026-12-03): tooling mypy, black, dan ruff dijalankan dalam CI
+selama uji materi Python (lihat .github/workflows).
 """
 
 import asyncio
