@@ -4,6 +4,9 @@
 
 nilai = 85
 
+# Catatan (2026-12-03): latihan lanjutan bisa mencoba nested match-case
+# dengan guard clause dan pattern matching pada objek.
+
 if nilai >= 90:
     grade = "A"
 elif nilai >= 80:
