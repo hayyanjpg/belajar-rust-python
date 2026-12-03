@@ -68,6 +68,10 @@ Folder latihan dan catatan belajar bahasa pemrograman Python.
 - `test_23_tuple_set_unpacking.py` — 6 test pytest untuk materi 23
 - Jalankan: `pytest 11_testing.py test_23_tuple_set_unpacking.py -v`
 
+Rencana (2026-12-03): integrasi uji properti Hypothesis (materi 29) dan
+benchmark mikro timeit (materi 30) ke suite pytest agar dijalankan secara
+otomatis lewat CI.
+
 ## Sumber Belajar
 - Python Official Tutorial — https://docs.python.org/3/tutorial/
 - Real Python — https://realpython.com/
