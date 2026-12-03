@@ -57,6 +57,10 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
 
+Rencana (2026-12-03): ubah kedua contoh di atas menjadi project Cargo
+terpisah yang bisa dijalankan dengan `cargo run`, lengkap dengan `Cargo.toml`
+dan `cargo test`. Lihat progress checklist di root README.md.
+
 ## Sumber Belajar
 - The Rust Programming Language (Rust Book) — https://doc.rust-lang.org/book/
 - Rustlings — latihan interaktif
