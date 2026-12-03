@@ -4,6 +4,9 @@
 
 import csv
 import json
+
+# Catatan (2026-12-03): latihan lanjutan bisa mencoba memory-mapped file,
+# streaming I/O untuk berkas besar, dan validasi skema JSON.
 from pathlib import Path
 
 # ============================================
