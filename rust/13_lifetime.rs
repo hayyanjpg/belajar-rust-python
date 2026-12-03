@@ -2,6 +2,9 @@
 // Penjelasan: Lifetime ('a) adalah cara compiler memastikan reference selalu valid.
 // Lifetime TIDAK mengubah umur data; ia hanya memberi tahu compiler hubungan umur
 // antar-reference. Sebagian besar lifetime sudah di-infer otomatis (lifetime elision).
+//
+// Catatan (2026-12-03): materi lifetime adalah kandidat untuk latihan tambahan
+// mengenai lifetime bound pada struct dan fungsi generik.
 
 use std::fmt::Display;
 
