@@ -3,6 +3,9 @@
 
 Tahap 5: Proyek Nyata - Rust
 Materi: axum, tokio, REST API, routing, JSON, state
+
+Catatan (2026-12-03): rencana selanjutnya ubah contoh ini menjadi project Cargo
+yang bisa dijalankan dengan `cargo run` (lihat Rust/README.md progress checklist).
 """
 
 use axum::{
