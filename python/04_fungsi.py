@@ -4,6 +4,9 @@
 def sapa(nama):
     print(f"Halo, {nama}!")
 
+# Catatan (2026-12-03): latihan lanjutan bisa mencoba fungsi rekursif
+# dengan memoization dan dekorator untuk caching hasil.
+
 
 def tambah(a, b):
     return a + b
