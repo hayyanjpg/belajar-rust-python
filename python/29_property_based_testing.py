@@ -2,6 +2,9 @@
 """Materi pengujian berbasis properti: menguji aturan, bukan contoh tunggal.
 
 Jalankan dengan: python 29_property_based_testing.py
+
+Catatan (2026-12-03): uji propersi ini rencanakan diintegrasikan ke suite pytest
+(lihat catatan di python/11_testing.py dan python/README.md).
 """
 
 from itertools import pairwise
