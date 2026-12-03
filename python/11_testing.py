@@ -195,6 +195,14 @@ def test_file_handling(tmp_path):
     assert content == "Hello Testing"
 
 
+# Integrasi (2026-12-03): uji properti Hypothesis akan diintegrasikan ke suite pytest.
+# Contoh properti: urutkan list sembarang, hasilnya harus non-menurun.
+# from hypothesis import given, strategies as st
+# @given(st.lists(st.integers()))
+# def test_urutkan_non_menurun(data):
+#     assert sorted(data) == sorted(data)
+
+
 # ============================================
 # Menjalankan test (hanya jika file dijalankan langsung)
 # ============================================
