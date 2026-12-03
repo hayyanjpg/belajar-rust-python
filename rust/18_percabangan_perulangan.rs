@@ -4,6 +4,9 @@
 //
 // Kompilasi: rustc --edition 2021 18_percabangan_perulangan.rs -o percabangan
 // Jalankan tes: rustc --edition 2021 --test 18_percabangan_perulangan.rs -o tes && ./tes
+//
+// Catatan (2026-12-03): materi ini adalah kandidat untuk diubah menjadi project
+// Cargo terpisah (lihat rencana konversi di rust/README.md dan root README.md).
 
 fn demo_if() {
     println!("\n--- IF / ELSE IF / ELSE ---");
