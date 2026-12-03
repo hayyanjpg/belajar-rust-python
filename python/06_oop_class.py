@@ -84,6 +84,10 @@ class Mahasiswa:
         return self._ipk < other._ipk
 
 
+# Catatan (2026-12-03): pola `NotImplemented` di atas adalah kandidat untuk
+# diperluas dengan implementasi perbandingan lengkap di materi lanjutan.
+
+
 # ============================================
 # 2. INHERITANCE (PEWARISAN)
 # ============================================
