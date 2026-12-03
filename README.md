@@ -174,3 +174,8 @@ cargo test
   dikompilasi dengan `rustc` (kecuali 16–17 yang berupa contoh dengan crate eksternal).
 - CI GitHub Actions mengompilasi file Rust standalone, menjalankan unit test
   materi 18–20 dan 23, test Python 11 & 23, serta `cargo test` untuk semua project Cargo.
+
+- Sesi pengembangan (2026-12-03): catatan rencana konversi contoh Rust (`16_cli_clap.rs`,
+  `17_web_axum.rs`, `18_percabangan_perulangan.rs`) ke project Cargo terpisah, serta
+  integrasi uji properti Hypothesis dan benchmark timeit ke suite pytest. Detail ada di
+  masing-masing file materi dan sub-folder README.
