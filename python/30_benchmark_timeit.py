@@ -65,6 +65,12 @@ def latihan() -> None:
     print("Latihan materi 30: semua assert lolos.")
 
 
+# Integrasi (2026-12-03): benchmark timeit akan diintegrasikan ke suite pytest.
+# def test_benchmark_join_lebih_cepat_dari_tambah(benchmark):
+#     from timeit import repeat
+#     assert benchmark(gabung_dengan_join, 100) < benchmark(gabung_dengan_tambah, 100)
+
+
 if __name__ == "__main__":
     demo()
     latihan()
