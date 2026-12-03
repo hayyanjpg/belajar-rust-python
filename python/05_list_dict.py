@@ -4,6 +4,9 @@ from typing import Any
 print("=== LIST ===")
 buah = ["apel", "mangga", "jeruk", "pisang"]
 print("List awal:", buah)
+
+# Catatan (2026-12-03): latihan lanjutan bisa mencoba nested dict,
+# comprehension kompleks, dan operasi set pada dictionary.
 print("Index 0  :", buah[0])
 print("Index -1 :", buah[-1])
 print("Slice 1:3:", buah[1:3])
