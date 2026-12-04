@@ -54,6 +54,15 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
 - [x] 23_trait_object_dan_generic.rs — `dyn Trait`, generic bound, 3 unit test
   - `rustc --edition 2021 --test 23_trait_object_dan_generic.rs -o materi23_test`
 
+### Tahap 8 - Macro, Testing & I/O (2026-12-05)
+- [x] 24_macros.rs - `macro_rules!`, variadic, `stringify!`
+- [x] 25_unit_testing.rs - `#[cfg(test)]`, `should_panic`, test mengembalikan `Result`
+- [x] 26_trait_lanjutan.rs - supertrait, associated type, blanket impl
+- [x] 27_error_custom.rs - enum error, `Display`, `Error::source`, `From`, `?`
+- [x] 28_file_io.rs - `File`, `BufReader`, `writeln!`, metadata
+- [x] 29_thread_channel.rs - `thread::spawn`, `mpsc`, `Arc<Mutex<T>>`
+- [x] 30_rc_refcell.rs - `Rc<RefCell<T>>`, `Weak`, mencegah siklus
+
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
 
