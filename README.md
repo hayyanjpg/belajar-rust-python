@@ -77,6 +77,7 @@ belajar-rust-python/
 
 ### Python - Tahap 6 (Konkurensi, Data & Keamanan, 2026-12-06)
 - [x] 38_csv_json_pipeline.py - pipeline CSV ke JSON: validasi baris, agregasi kategori, `dataclass`
+- [x] 39_subprocess_os.py - `subprocess.run` (capture, timeout, error), `shutil` (copytree, make_archive, move, rmtree)
 
 ### Rust - Tahap 1 (Fondasi)
 - [x] 01_hello_world.rs - Print, format, debug (+ 6 latihan format)

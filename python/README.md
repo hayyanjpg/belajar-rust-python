@@ -67,6 +67,7 @@ Folder latihan dan catatan belajar bahasa pemrograman Python.
 
 ### Tahap 9 - Data Pipeline & Keamanan (2026-12-06)
 - [x] 38_csv_json_pipeline.py - ETL mini: `csv.DictReader`, validasi baris, agregasi, `json.dumps`
+- [x] 39_subprocess_os.py - perintah eksternal via `subprocess.run` (timeout, stderr) dan `shutil` untuk salin/arsip/hapus
 
 ### Mini Project
 - [x] 16_mini_project_kasir.py — Kasir CLI (OOP, exception, JSON, type hints)
