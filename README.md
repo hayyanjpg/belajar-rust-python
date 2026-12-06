@@ -117,6 +117,9 @@ belajar-rust-python/
 - [x] 21_async_tokio/ - `async`/`await`, `spawn`, `join!`, channel, timeout (4 test)
 - [x] 22_publish_crate/ - contoh crate + panduan `cargo publish` (3 test + 1 doctest)
 - [x] 23_trait_object_dan_generic.rs - `dyn Trait`, generic bound, 3 unit test
+### Rust - Tahap 9 (Konversi Tipe & Formatting, 2026-12-06)
+- [x] 31_trait_konversi.rs - `From`/`Into`, `TryFrom`, `FromStr`, `AsRef`, `Deref` (5 unit test)
+
 ### Selanjutnya (Planned)
 
 - [~] Rust: ubah contoh `16_cli_clap.rs` dan `17_web_axum.rs` jadi project Cargo yang bisa dijalankan (rencana dicatat 2026-12-03)

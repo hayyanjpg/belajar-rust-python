@@ -63,6 +63,10 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
 - [x] 29_thread_channel.rs - `thread::spawn`, `mpsc`, `Arc<Mutex<T>>`
 - [x] 30_rc_refcell.rs - `Rc<RefCell<T>>`, `Weak`, mencegah siklus
 
+### Tahap 9 - Konversi Tipe & Formatting (2026-12-06)
+- [x] 31_trait_konversi.rs - `From`/`Into` bolak-balik, `TryFrom` dengan validasi, `FromStr`, `AsRef`, `Deref`
+  - `rustc --edition 2021 --test 31_trait_konversi.rs -o materi31_test`
+
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
 
