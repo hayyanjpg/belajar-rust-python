@@ -65,6 +65,9 @@ Folder latihan dan catatan belajar bahasa pemrograman Python.
 - [x] 36_profiling.py - `cProfile`, `pstats`, `tracemalloc`, `perf_counter`
 - [x] 37_web_scraping.py - `html.parser`, ekstraksi judul/tautan, etika scraping
 
+### Tahap 9 - Data Pipeline & Keamanan (2026-12-06)
+- [x] 38_csv_json_pipeline.py - ETL mini: `csv.DictReader`, validasi baris, agregasi, `json.dumps`
+
 ### Mini Project
 - [x] 16_mini_project_kasir.py — Kasir CLI (OOP, exception, JSON, type hints)
   - `python 16_mini_project_kasir.py` untuk demo

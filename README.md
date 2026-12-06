@@ -32,7 +32,7 @@ belajar-rust-python/
 4. Standard library & tooling: venv, pip, pytest
 5. Spesialisasi: data analysis, web dev, automation, database
 
-## Progress Checklist (Updated: 2026-11-28)
+## Progress Checklist (Updated: 2026-12-06)
 
 ### Python - Tahap 1 & 2 (Fondasi & Struktur Data)
 - [x] 01_variabel.py - Variabel, tipe data, casting, konstanta (+ 5 latihan)
@@ -74,6 +74,9 @@ belajar-rust-python/
 - [x] 29_property_based_testing.py - Hypothesis: strategy, invansi, properti sorting
 - [x] 30_benchmark_timeit.py - `timeit`, `repeat`, perbandingan `+` vs `join` dan list vs set
 - [x] `python/pyproject.toml` - packaging modern + simulasi publish ke TestPyPI
+
+### Python - Tahap 6 (Konkurensi, Data & Keamanan, 2026-12-06)
+- [x] 38_csv_json_pipeline.py - pipeline CSV ke JSON: validasi baris, agregasi kategori, `dataclass`
 
 ### Rust - Tahap 1 (Fondasi)
 - [x] 01_hello_world.rs - Print, format, debug (+ 6 latihan format)
