@@ -122,6 +122,7 @@ belajar-rust-python/
 ### Rust - Tahap 9 (Konversi Tipe & Formatting, 2026-12-06)
 - [x] 31_trait_konversi.rs - `From`/`Into`, `TryFrom`, `FromStr`, `AsRef`, `Deref` (5 unit test)
 - [x] 32_const_generics.rs - const generics pada fungsi/struct, `Add` untuk `Vektor<N>`, matriks `<B, K> x <K, M>`, `PhantomData`
+- [x] 33_trait_format.rs - `Display`/`Debug` manual, `FromStr` dengan error bersumber, `LowerHex`, format lebar/fill (7 unit test)
 
 ### Selanjutnya (Planned)
 

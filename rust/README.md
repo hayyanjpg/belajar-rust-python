@@ -68,6 +68,8 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
   - `rustc --edition 2021 --test 31_trait_konversi.rs -o materi31_test`
 - [x] 32_const_generics.rs - `fn f<const N: usize>`, `Vektor<N>`, perkalian `Matriks<BARIS, KOLOM>`, `PhantomData` untuk id bertipe
   - `rustc --edition 2021 --test 32_const_generics.rs -o materi32_test`
+- [x] 33_trait_format.rs - `Display`, `Debug` manual + `{:#?}`, `FromStr`, `Error::source`, `LowerHex` warna
+  - `rustc --edition 2021 --test 33_trait_format.rs -o materi33_test`
 
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
