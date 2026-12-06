@@ -120,6 +120,7 @@ belajar-rust-python/
 - [x] 23_trait_object_dan_generic.rs - `dyn Trait`, generic bound, 3 unit test
 ### Rust - Tahap 9 (Konversi Tipe & Formatting, 2026-12-06)
 - [x] 31_trait_konversi.rs - `From`/`Into`, `TryFrom`, `FromStr`, `AsRef`, `Deref` (5 unit test)
+- [x] 32_const_generics.rs - const generics pada fungsi/struct, `Add` untuk `Vektor<N>`, matriks `<B, K> x <K, M>`, `PhantomData`
 
 ### Selanjutnya (Planned)
 

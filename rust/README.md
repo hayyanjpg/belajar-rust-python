@@ -66,6 +66,8 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
 ### Tahap 9 - Konversi Tipe & Formatting (2026-12-06)
 - [x] 31_trait_konversi.rs - `From`/`Into` bolak-balik, `TryFrom` dengan validasi, `FromStr`, `AsRef`, `Deref`
   - `rustc --edition 2021 --test 31_trait_konversi.rs -o materi31_test`
+- [x] 32_const_generics.rs - `fn f<const N: usize>`, `Vektor<N>`, perkalian `Matriks<BARIS, KOLOM>`, `PhantomData` untuk id bertipe
+  - `rustc --edition 2021 --test 32_const_generics.rs -o materi32_test`
 
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
