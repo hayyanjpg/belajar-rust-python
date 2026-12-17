@@ -10,10 +10,6 @@ import os
 import requests  # type: ignore[import-not-found,import-untyped]
 from bs4 import BeautifulSoup  # type: ignore[import-not-found,import-untyped]
 
-# ============================================================================
-# 1. REQUESTS - REST API Client
-# ============================================================================
-
 
 def demo_requests():
     print("=== DEMO REQUESTS ===")
@@ -158,10 +154,7 @@ for a in soup.find_all('a', href=True):
     print(a['href'], a.text.strip())
     """)
 
-
-# ============================================================================
 # 3. FILE AUTOMATION
-# ============================================================================
 
 
 def demo_file_automation():
@@ -218,3 +211,4 @@ if __name__ == "__main__":
     latihan_requests()
     latihan_beautifulsoup()
     print("\nDemo selesai. Lihat folder data_latihan/ untuk hasil automasi.")
+    print("20 MODUL AUTOMASI")
