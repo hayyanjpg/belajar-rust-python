@@ -7,10 +7,7 @@ from unittest.mock import MagicMock
 
 import pytest
 
-
-# ============================================
 # 1. Fungsi yang akan diuji
-# ============================================
 def tambah(a, b):
     return a + b
 
@@ -37,9 +34,7 @@ def bagi(a, b):
     return a / b
 
 
-# ============================================
 # 2. unittest - Built-in Testing Framework
-# ============================================
 # Jalankan dengan: python -m unittest python/11_testing.py -v
 
 
