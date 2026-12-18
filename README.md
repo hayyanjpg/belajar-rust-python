@@ -32,7 +32,7 @@ belajar-rust-python/
 4. Standard library & tooling: venv, pip, pytest
 5. Spesialisasi: data analysis, web dev, automation, database
 
-## Progress Checklist (Updated: 2026-12-06)
+## Progress Checklist (Updated: 2026-12-18)
 
 ### Python - Tahap 1 & 2 (Fondasi & Struktur Data)
 - [x] 01_variabel.py - Variabel, tipe data, casting, konstanta (+ 5 latihan)
@@ -75,7 +75,16 @@ belajar-rust-python/
 - [x] 30_benchmark_timeit.py - `timeit`, `repeat`, perbandingan `+` vs `join` dan list vs set
 - [x] `python/pyproject.toml` - packaging modern + simulasi publish ke TestPyPI
 
-### Python - Tahap 6 (Konkurensi, Data & Keamanan, 2026-12-06)
+### Python - Tahap 6 (Konkurensi, HTTP & Profiling, 2026-11-27)
+- [x] 31_threading_lock.py - `threading`, `Lock`, `queue.Queue`, `ThreadPoolExecutor`
+- [x] 32_multiprocessing_pool.py - `ProcessPoolExecutor`, beban CPU-bound, guard `__main__`
+- [x] 33_asyncio_gather.py - `gather`, `as_completed`, `wait_for`, `TaskGroup`
+- [x] 34_http_json.py - `urllib.request`, parsing JSON, penanganan HTTP error
+- [x] 35_design_pattern.py - Strategy, Factory, Observer, Singleton
+- [x] 36_profiling.py - `cProfile`, `pstats`, `tracemalloc`, `perf_counter`
+- [x] 37_web_scraping.py - `html.parser`, ekstraksi judul/tautan, etika scraping
+
+### Python - Tahap 7 (Data Pipeline & Keamanan, 2026-12-06)
 - [x] 38_csv_json_pipeline.py - pipeline CSV ke JSON: validasi baris, agregasi kategori, `dataclass`
 - [x] 39_subprocess_os.py - `subprocess.run` (capture, timeout, error), `shutil` (copytree, make_archive, move, rmtree)
 - [x] 40_secrets_hashlib.py - `hashlib` (SHA-256 teks/berkas), `hmac` + `compare_digest`, PBKDF2 bersalt, `secrets`
@@ -119,6 +128,16 @@ belajar-rust-python/
 - [x] 21_async_tokio/ - `async`/`await`, `spawn`, `join!`, channel, timeout (4 test)
 - [x] 22_publish_crate/ - contoh crate + panduan `cargo publish` (3 test + 1 doctest)
 - [x] 23_trait_object_dan_generic.rs - `dyn Trait`, generic bound, 3 unit test
+
+### Rust - Tahap 8 (Macro, Testing & I/O, 2026-12-05)
+- [x] 24_macros.rs - `macro_rules!`, variadic, `stringify!`
+- [x] 25_unit_testing.rs - `#[cfg(test)]`, `should_panic`, test mengembalikan `Result`
+- [x] 26_trait_lanjutan.rs - supertrait, associated type, blanket impl
+- [x] 27_error_custom.rs - enum error, `Display`, `Error::source`, `From`, `?`
+- [x] 28_file_io.rs - `File`, `BufReader`, `writeln!`, metadata
+- [x] 29_thread_channel.rs - `thread::spawn`, `mpsc`, `Arc<Mutex<T>>`
+- [x] 30_rc_refcell.rs - `Rc<RefCell<T>>`, `Weak`, mencegah siklus
+
 ### Rust - Tahap 9 (Konversi Tipe & Formatting, 2026-12-06)
 - [x] 31_trait_konversi.rs - `From`/`Into`, `TryFrom`, `FromStr`, `AsRef`, `Deref` (5 unit test)
 - [x] 32_const_generics.rs - const generics pada fungsi/struct, `Add` untuk `Vektor<N>`, matriks `<B, K> x <K, M>`, `PhantomData`
