@@ -143,6 +143,9 @@ belajar-rust-python/
 - [x] 32_const_generics.rs - const generics pada fungsi/struct, `Add` untuk `Vektor<N>`, matriks `<B, K> x <K, M>`, `PhantomData`
 - [x] 33_trait_format.rs - `Display`/`Debug` manual, `FromStr` dengan error bersumber, `LowerHex`, format lebar/fill (7 unit test)
 
+### Rust - Tahap 10 (Pattern Matching Lanjutan, 2026-12-18)
+- [x] 34_pattern_matching_lanjutan.rs - destructuring struct, or-pattern, rentang `@`, slice pattern, `let ... else`, `matches!` (6 unit test)
+
 ### Selanjutnya (Planned)
 
 - [~] Rust: ubah contoh `16_cli_clap.rs` dan `17_web_axum.rs` jadi project Cargo yang bisa dijalankan (rencana dicatat 2026-12-03)
@@ -197,7 +200,7 @@ cargo test
 - Semua materi ditulis dengan komentar berbahasa Indonesia dan dilengkapi latihan.
 - File yang dibuat saat latihan (`data_latihan/`, file sementara) sudah diabaikan
   lewat `.gitignore`.
-- Materi Python 12–28 dan Rust 09–22 adalah lanjutan setelah tahap dasar.
+- Materi Python 12–40 dan Rust 09–34 adalah lanjutan setelah tahap dasar.
 - `rust/12_module_cargo/`, `rust/21_async_tokio/`, dan `rust/22_publish_crate/`
   adalah project Cargo; materi Rust lainnya adalah file `.rs` tunggal yang bisa
   dikompilasi dengan `rustc` (kecuali 16–17 yang berupa contoh dengan crate eksternal).

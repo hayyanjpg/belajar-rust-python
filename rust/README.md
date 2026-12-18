@@ -71,6 +71,10 @@ Folder latihan dan catatan belajar bahasa pemrograman Rust.
 - [x] 33_trait_format.rs - `Display`, `Debug` manual + `{:#?}`, `FromStr`, `Error::source`, `LowerHex` warna
   - `rustc --edition 2021 --test 33_trait_format.rs -o materi33_test`
 
+### Tahap 10 - Pattern Matching Lanjutan (2026-12-18)
+- [x] 34_pattern_matching_lanjutan.rs - destructuring struct, or-pattern, `@` rentang, slice pattern, `let ... else`, `matches!`
+  - `rustc --edition 2021 --test 34_pattern_matching_lanjutan.rs -o materi34_test`
+
 Catatan: `16_cli_clap.rs` dan `17_web_axum.rs` adalah contoh yang memakai crate
 eksternal, jadi belum dikompilasi sebagai file standalone oleh CI.
 
